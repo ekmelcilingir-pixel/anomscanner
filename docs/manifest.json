@@ -1,5 +1,19 @@
 [
   {
+    "filename": "anomscanner-2026-12-01-1796084245212.html",
+    "for_date": "2026-12-01",
+    "generated_at": "2026-12-01T00:17:25.212554+00:00",
+    "flagged": [
+      "MU",
+      "AMPX",
+      "BE",
+      "CLS",
+      "EOSE",
+      "GRBK",
+      "VRT"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-11-27-1795810377189.html",
     "for_date": "2026-11-27",
     "generated_at": "2026-11-27T20:12:57.190313+00:00",

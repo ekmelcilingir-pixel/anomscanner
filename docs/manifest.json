@@ -1,5 +1,17 @@
 [
   {
+    "filename": "anomscanner-2026-12-04-1796413912281.html",
+    "for_date": "2026-12-04",
+    "generated_at": "2026-12-04T19:51:52.281698+00:00",
+    "flagged": [
+      "NVDA",
+      "CLS",
+      "STRL",
+      "VRT",
+      "ASML"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-03-1796305518119.html",
     "for_date": "2026-12-03",
     "generated_at": "2026-12-03T13:45:18.120479+00:00",

@@ -1,5 +1,16 @@
 [
   {
+    "filename": "anomscanner-2026-12-08-1796769316007.html",
+    "for_date": "2026-12-08",
+    "generated_at": "2026-12-08T22:35:16.007790+00:00",
+    "flagged": [
+      "SNPS",
+      "CDNS",
+      "MOD",
+      "GRBK"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-08-1796690605230.html",
     "for_date": "2026-12-08",
     "generated_at": "2026-12-08T00:43:25.231020+00:00",

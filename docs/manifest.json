@@ -1,5 +1,20 @@
 [
   {
+    "filename": "anomscanner-2026-12-08-1796690605230.html",
+    "for_date": "2026-12-08",
+    "generated_at": "2026-12-08T00:43:25.231020+00:00",
+    "flagged": [
+      "TSLA",
+      "AAOI",
+      "MOD",
+      "AMPX",
+      "BE",
+      "CLS",
+      "VRT",
+      "ASML"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-04-1796413912281.html",
     "for_date": "2026-12-04",
     "generated_at": "2026-12-04T19:51:52.281698+00:00",

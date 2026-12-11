@@ -1,5 +1,19 @@
 [
   {
+    "filename": "anomscanner-2026-12-11-1796963900496.html",
+    "for_date": "2026-12-11",
+    "generated_at": "2026-12-11T04:38:20.497174+00:00",
+    "flagged": [
+      "CDNS",
+      "TEM",
+      "GRBK",
+      "STRL",
+      "VRT",
+      "POWL",
+      "EME"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-10-1796866866260.html",
     "for_date": "2026-12-10",
     "generated_at": "2026-12-10T01:41:06.261572+00:00",

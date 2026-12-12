@@ -1,5 +1,16 @@
 [
   {
+    "filename": "anomscanner-2026-12-12-1797049632692.html",
+    "for_date": "2026-12-12",
+    "generated_at": "2026-12-12T04:27:12.692792+00:00",
+    "flagged": [
+      "ASML",
+      "HWM",
+      "XOM",
+      "NOW"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-11-1796963900496.html",
     "for_date": "2026-12-11",
     "generated_at": "2026-12-11T04:38:20.497174+00:00",

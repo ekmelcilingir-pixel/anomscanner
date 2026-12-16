@@ -1,5 +1,21 @@
 [
   {
+    "filename": "anomscanner-2026-12-16-1797452650414.html",
+    "for_date": "2026-12-16",
+    "generated_at": "2026-12-16T20:24:10.414546+00:00",
+    "flagged": [
+      "AMD",
+      "MRVL",
+      "ALAB",
+      "CLS",
+      "BE",
+      "VRT",
+      "ASML",
+      "STRL",
+      "POWL"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-16-1797397832718.html",
     "for_date": "2026-12-16",
     "generated_at": "2026-12-16T05:10:32.719292+00:00",

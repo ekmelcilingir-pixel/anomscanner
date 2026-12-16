@@ -1,5 +1,15 @@
 [
   {
+    "filename": "anomscanner-2026-12-16-1797397832718.html",
+    "for_date": "2026-12-16",
+    "generated_at": "2026-12-16T05:10:32.719292+00:00",
+    "flagged": [
+      "CDNS",
+      "GRBK",
+      "EOSE"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-15-1797324773555.html",
     "for_date": "2026-12-15",
     "generated_at": "2026-12-15T08:52:53.555603+00:00",

@@ -1,5 +1,20 @@
 [
   {
+    "filename": "anomscanner-2026-12-17-1797527889158.html",
+    "for_date": "2026-12-17",
+    "generated_at": "2026-12-17T17:18:09.158493+00:00",
+    "flagged": [
+      "NVDA",
+      "MRVL",
+      "ALAB",
+      "AAOI",
+      "TEM",
+      "STRL",
+      "VRT",
+      "ASML"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-16-1797452650414.html",
     "for_date": "2026-12-16",
     "generated_at": "2026-12-16T20:24:10.414546+00:00",

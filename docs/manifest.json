@@ -1,5 +1,13 @@
 [
   {
+    "filename": "anomscanner-2026-12-24-1798134848571.html",
+    "for_date": "2026-12-24",
+    "generated_at": "2026-12-24T17:54:08.572185+00:00",
+    "flagged": [
+      "EOSE"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-23-1798049250830.html",
     "for_date": "2026-12-23",
     "generated_at": "2026-12-23T18:07:30.831107+00:00",

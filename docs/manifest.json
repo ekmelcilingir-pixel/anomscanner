@@ -1,5 +1,13 @@
 [
   {
+    "filename": "anomscanner-2026-12-28-1798493996104.html",
+    "for_date": "2026-12-28",
+    "generated_at": "2026-12-28T21:39:56.104959+00:00",
+    "flagged": [
+      "ASML"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-25-1798221267503.html",
     "for_date": "2026-12-25",
     "generated_at": "2026-12-25T17:54:27.503757+00:00",

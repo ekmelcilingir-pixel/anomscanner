@@ -1,5 +1,13 @@
 [
   {
+    "filename": "anomscanner-2026-12-30-1798656030914.html",
+    "for_date": "2026-12-30",
+    "generated_at": "2026-12-30T18:40:30.914852+00:00",
+    "flagged": [
+      "GRBK"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-29-1798570875890.html",
     "for_date": "2026-12-29",
     "generated_at": "2026-12-29T19:01:15.890973+00:00",

@@ -1,5 +1,13 @@
 [
   {
+    "filename": "anomscanner-2027-01-01-1798829935307.html",
+    "for_date": "2027-01-01",
+    "generated_at": "2027-01-01T18:58:55.307984+00:00",
+    "flagged": [
+      "XOM"
+    ]
+  },
+  {
     "filename": "anomscanner-2026-12-31-1798743424463.html",
     "for_date": "2026-12-31",
     "generated_at": "2026-12-31T18:57:04.463825+00:00",
